@@ -1,3 +1,3 @@
-# AED_S1
-Semana 1 | Algoritmos y estructura de datos
+# Base de Datos 2
+Semana 1 | Instalacion de Postgres
 ---
